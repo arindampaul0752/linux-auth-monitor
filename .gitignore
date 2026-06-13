@@ -1,0 +1,12 @@
+_pycache_/
+*.pyc
+
+*.log
+
+venv/
+.env
+
+auth_monitor_attackers.json
+
+logs/*
+!logs/.gitkeep
